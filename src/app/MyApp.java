@@ -110,6 +110,7 @@ public class MyApp extends javax.swing.JFrame {
         jLabel3.setText("Angkatan");
 
         btnSimpan.setBackground(new java.awt.Color(204, 204, 204));
+        btnSimpan.setForeground(new java.awt.Color(0, 0, 0));
         btnSimpan.setText("SIMPAN");
         btnSimpan.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
@@ -161,13 +162,13 @@ public class MyApp extends javax.swing.JFrame {
 
         tblData.setModel(new javax.swing.table.DefaultTableModel(
             new Object [][] {
-                {null, null, null, null},
-                {null, null, null, null},
-                {null, null, null, null},
-                {null, null, null, null}
+                {null, null, null},
+                {null, null, null},
+                {null, null, null},
+                {null, null, null}
             },
             new String [] {
-                "Title 1", "Title 2", "Title 3", "Title 4"
+                "NIM", "NAMA", "ANGKATAN"
             }
         ));
         jScrollPane1.setViewportView(tblData);
